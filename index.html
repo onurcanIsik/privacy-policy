@@ -3,97 +3,213 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gizlilik Politikası | AppName</title>
+  <title>Gizlilik Politikası / Privacy Policy | Cluely</title>
   <style>
-    :root {
-      --fg:#111; --muted:#666; --bg:#fff; --card:#fafafa; --accent:#4f46e5;
-    }
+    :root { --fg:#111; --muted:#666; --bg:#fff; --card:#fafafa; --accent:#4f46e5; }
+    * { box-sizing: border-box; }
     body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:var(--fg); background:var(--bg); }
-    .wrap { max-width: 860px; margin: 40px auto; padding: 0 20px; }
-    header { margin-bottom: 24px; }
-    h1 { font-size: 28px; margin: 0 0 8px; }
-    .muted { color: var(--muted); }
-    section { background: var(--card); border:1px solid #eee; border-radius: 12px; padding: 20px; margin: 16px 0; }
+    .wrap { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    header { margin-bottom: 20px; display:flex; flex-wrap:wrap; gap:12px; align-items: center; justify-content: space-between; }
+    h1 { font-size: 28px; margin: 0; }
+    .muted { color: var(--muted); font-size:14px; }
+    .lang-switch { display:flex; gap:8px; }
+    .btn { padding:8px 12px; border-radius:10px; border:1px solid #e5e7eb; background:#fff; cursor:pointer; font-weight:600; }
+    .btn[aria-current="true"] { border-color: var(--accent); color:#fff; background: var(--accent); }
+    section { background: var(--card); border:1px solid #eee; border-radius: 12px; padding: 20px; margin: 14px 0; }
     h2 { font-size: 18px; margin: 0 0 10px; }
     ul { margin: 8px 0 0 18px; }
     a { color: var(--accent); text-decoration: none; }
-    footer { margin: 28px 0; color: var(--muted); font-size: 14px; }
-    .lang-note { font-size: 14px; color: var(--muted); margin-top: 4px;}
-    code { background:#f3f3f3; padding:2px 6px; border-radius:6px; font-size: 85%; }
+    footer { margin: 26px 0; color: var(--muted); font-size: 14px; display:flex; justify-content: space-between; gap:12px; flex-wrap:wrap; }
+    .note { font-size: 13px; color: var(--muted); }
+    /* Dil blokları */
+    [data-lang] { display:none; }
+    [data-lang].active { display:block; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>Gizlilik Politikası</h1>
-      <div class="muted">Son güncelleme: <strong>2025-08-15</strong></div>
-      <div class="lang-note">Not: Bu sayfa App Store/Google Play için uygundur. İngilizce sürüme ihtiyaç olursa iletişime geçebilirsiniz.</div>
+      <div>
+        <h1>Cluely — Gizlilik Politikası / Privacy Policy</h1>
+        <div class="muted">Son güncelleme / Last updated: <strong>2025-08-15</strong></div>
+      </div>
+      <nav class="lang-switch" aria-label="Language switch">
+        <button class="btn" id="btn-tr" data-setlang="tr" aria-current="true">Türkçe</button>
+        <button class="btn" id="btn-en" data-setlang="en" aria-current="false">English</button>
+      </nav>
     </header>
 
-    <section>
-      <h2>1) Genel Bilgi</h2>
-      <p><strong>AppName</strong> (“Uygulama”), <strong>Şirket/Developer Adı</strong> (“Biz”) tarafından sunulan bir mobil kelime oyunudur. Bu gizlilik politikası, uygulamayı kullanırken hangi verilerin nasıl işlendiğini açıklar.</p>
-    </section>
+    <!-- ========================= TR ========================= -->
+    <div id="content-tr" data-lang="tr" class="active" lang="tr">
+      <p class="note">Bu sayfa Google Play / App Store politikalarıyla uyumlu olacak şekilde hazırlanmıştır.</p>
 
-    <section>
-      <h2>2) Topladığımız Veriler</h2>
-      <p><strong>Kişisel veri toplamıyoruz.</strong> Uygulama; ad, e-posta, telefon gibi kişisel tanımlayıcı bilgileri istemez ve işlemez.</p>
-      <ul>
-        <li><strong>Cihaz içi veriler:</strong> Oyun ilerlemesi, ayarlar ve tercihlerinizi <em>yalnızca cihazınızda</em> (örn. local storage / shared preferences) saklayabiliriz.</li>
-        <li><strong>Hesap oluşturma:</strong> Uygulama içinde hesap oluşturma veya giriş özelliği yoksa dışarıyla veri paylaşımı yapılmaz.</li>
-      </ul>
-    </section>
+      <section>
+        <h2>1) Genel Bilgi</h2>
+        <p><strong>Cluely</strong> (“Uygulama”), <strong>Onurcan Işık</strong> (“Biz”) tarafından sunulan bir mobil kelime oyunudur. Bu gizlilik politikası, uygulamayı kullanırken hangi verilerin nasıl işlendiğini açıklar.</p>
+      </section>
 
-    <section>
-      <h2>3) Verilerin Kullanım Amaçları</h2>
-      <ul>
-        <li>Oyun deneyimini sürdürmek ve iyileştirmek (ör. seviye/puan kaydı).</li>
-        <li>Hata ayıklama ve performans iyileştirme (cihaz içi günlükler).</li>
-      </ul>
-    </section>
+      <section>
+        <h2>2) Topladığımız Veriler</h2>
+        <p><strong>Kişisel veri toplamıyoruz.</strong> Uygulama; ad, e-posta, telefon gibi kişisel tanımlayıcı bilgileri istemez ve işlemez.</p>
+        <ul>
+          <li><strong>Cihaz içi veriler:</strong> Oyun ilerlemesi, ayarlar ve tercihlerinizi <em>yalnızca cihazınızda</em> (örn. local storage / shared preferences) saklayabiliriz.</li>
+          <li><strong>Hesap oluşturma:</strong> Uygulama içinde hesap oluşturma veya giriş özelliği yoksa dışarıyla veri paylaşımı yapılmaz.</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>4) Veri Paylaşımı</h2>
-      <p>Kişisel veri toplamadığımız için üçüncü taraflarla <strong>kişisel veri paylaşımı yapmayız.</strong> Cihaz içindeki oyun verileri, cihazınızdan dışarı gönderilmez.</p>
-    </section>
+      <section>
+        <h2>3) Verilerin Kullanım Amaçları</h2>
+        <ul>
+          <li>Oyun deneyimini sürdürmek ve iyileştirmek (ör. seviye/puan kaydı).</li>
+          <li>Hata ayıklama ve performans iyileştirme (cihaz içi günlükler).</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>5) Çocukların Gizliliği</h2>
-      <p>Uygulama, 13 yaş altı çocukların kişisel verilerini bilerek toplamayı hedeflemez. Kişisel veri toplamıyoruz; yine de ebeveynlerin çocuklarının dijital etkinliklerini gözetmesini öneririz.</p>
-    </section>
+      <section>
+        <h2>4) Veri Paylaşımı</h2>
+        <p>Kişisel veri toplamadığımız için üçüncü taraflarla <strong>kişisel veri paylaşımı yapmayız.</strong> Cihaz içindeki oyun verileri, cihazınızdan dışarı gönderilmez.</p>
+      </section>
 
-    <section>
-      <h2>6) Güvenlik</h2>
-      <p>Uygulama içi veriler cihazınızda saklanır. Cihazınızı korumak (şifre, biyometrik kilit vb.) en iyi güvenlik yöntemidir. Sunucuya veri göndermediğimiz durumlarda dahi, genel güvenlik önlemlerini uygularız.</p>
-    </section>
+      <section>
+        <h2>5) Çocukların Gizliliği</h2>
+        <p>Uygulama, 13 yaş altı çocukların kişisel verilerini bilerek toplamayı hedeflemez. Kişisel veri toplamadığımız için, ebeveynlerin çocuklarının dijital etkinliklerini gözetmesini öneririz.</p>
+      </section>
 
-    <section>
-      <h2>7) Saklama Süresi</h2>
-      <p>Oyun ilerlemesi ve ayarlar gibi veriler, siz uygulamayı silene kadar cihazınızda kalır. Uygulamayı kaldırdığınızda bu veriler de kaldırılabilir.</p>
-    </section>
+      <section>
+        <h2>6) Güvenlik</h2>
+        <p>Uygulama verileri cihazınızda saklanır. Cihazınızı korumak (şifre, biyometrik kilit vb.) en iyi güvenlik yöntemidir. Sunucuya veri göndermediğimiz durumlarda dahi genel güvenlik önlemlerini uygularız.</p>
+      </section>
 
-    <section>
-      <h2>8) Haklarınız</h2>
-      <p>Kişisel veri işlemediğimiz için genellikle hak kullanım başvurusu gerekmemektedir. Ancak her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz.</p>
-    </section>
+      <section>
+        <h2>7) Saklama Süresi</h2>
+        <p>Oyun ilerlemesi ve ayarlar gibi veriler, uygulamayı silene kadar cihazınızda kalır. Uygulamayı kaldırdığınızda bu veriler de kaldırılabilir.</p>
+      </section>
 
-    <section>
-      <h2>9) Değişiklikler</h2>
-      <p>Bu politika zaman zaman güncellenebilir. “Son güncelleme” tarihi sayfanın üst kısmında yer alır. Önemli değişikliklerde makul yöntemlerle bilgilendirme yaparız.</p>
-    </section>
+      <section>
+        <h2>8) Haklarınız</h2>
+        <p>Kişisel veri işlemediğimiz için genellikle hak kullanım başvurusu gerekmemektedir. Yine de her türlü soru ve talep için bizimle iletişime geçebilirsiniz.</p>
+      </section>
 
-    <section>
-      <h2>10) İletişim</h2>
-      <p>Bu politika hakkında sorularınız için: <a href="mailto:iletisim@ornek.com">iletisim@ornek.com</a></p>
-      <p>Geliştirici: <strong>Şirket/Developer Adı</strong></p>
-    </section>
+      <section>
+        <h2>9) Değişiklikler</h2>
+        <p>Bu politika zaman zaman güncellenebilir. “Son güncelleme” tarihi sayfanın üst kısmında yer alır. Önemli değişikliklerde makul yöntemlerle bilgilendirme yaparız.</p>
+      </section>
+
+      <section>
+        <h2>10) İletişim</h2>
+        <p>Bu politika hakkında sorularınız için: <a href="mailto:onurcannisik@gmail.com">onurcannisik@gmail.com</a></p>
+        <p>Geliştirici: <strong>Onurcan Işık</strong></p>
+      </section>
+    </div>
+
+    <!-- ========================= EN ========================= -->
+    <div id="content-en" data-lang="en" lang="en">
+      <p class="note">This page is prepared to comply with Google Play / App Store policies.</p>
+
+      <section>
+        <h2>1) General Information</h2>
+        <p><strong>Cluely</strong> (“App”) is a mobile word game provided by <strong>Onurcan Işık</strong> (“We”). This Privacy Policy explains what data is processed and how it is handled when using the app.</p>
+      </section>
+
+      <section>
+        <h2>2) Data We Collect</h2>
+        <p><strong>We do not collect personal data.</strong> The app does not request or process personally identifiable information such as name, email, or phone number.</p>
+        <ul>
+          <li><strong>On-device data:</strong> Game progress, settings, and preferences may be stored <em>only on your device</em> (e.g., local storage / shared preferences).</li>
+          <li><strong>Account creation:</strong> If the app does not include account creation or sign-in features, no data is shared externally.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3) Purpose of Data Use</h2>
+        <ul>
+          <li>To maintain and improve the gaming experience (e.g., saving levels/scores).</li>
+          <li>For debugging and performance improvement (on-device logs).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4) Data Sharing</h2>
+        <p>Since we do not collect personal data, <strong>we do not share personal information with third parties.</strong> Game data stored on your device is not transmitted outside the device.</p>
+      </section>
+
+      <section>
+        <h2>5) Children’s Privacy</h2>
+        <p>The app does not knowingly collect personal information from children under 13. Although we do not collect personal data, we recommend that parents monitor their children’s digital activities.</p>
+      </section>
+
+      <section>
+        <h2>6) Security</h2>
+        <p>App data is stored on your device. Protecting your device (password, biometric lock, etc.) is the best security measure. Even when no data is sent to a server, we apply general security practices.</p>
+      </section>
+
+      <section>
+        <h2>7) Data Retention</h2>
+        <p>Data such as game progress and settings remains on your device until you delete the app. Once uninstalled, these data may also be removed.</p>
+      </section>
+
+      <section>
+        <h2>8) Your Rights</h2>
+        <p>Since we do not process personal data, exercising data protection rights is generally not required. However, you can contact us for any questions or requests.</p>
+      </section>
+
+      <section>
+        <h2>9) Changes</h2>
+        <p>This policy may be updated from time to time. The “Last updated” date appears at the top of the page. Significant changes will be communicated through reasonable means.</p>
+      </section>
+
+      <section>
+        <h2>10) Contact</h2>
+        <p>For questions regarding this policy: <a href="mailto:onurcannisik@gmail.com">onurcannisik@gmail.com</a></p>
+        <p>Developer: <strong>Onurcan Işık</strong></p>
+      </section>
+    </div>
 
     <footer>
-      © <span id="y"></span> Şirket/Developer Adı — AppName
+      <span>© <span id="y"></span> Onurcan Işık — Cluely</span>
+      <span class="muted">GitHub Pages</span>
     </footer>
   </div>
+
   <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
+    // Basit dil anahtarı: localStorage + URL hash (#tr / #en) desteği
+    (function () {
+      const $tr = document.getElementById('content-tr');
+      const $en = document.getElementById('content-en');
+      const btr = document.getElementById('btn-tr');
+      const ben = document.getElementById('btn-en');
+      const yearEl = document.getElementById('y');
+      yearEl.textContent = new Date().getFullYear();
+
+      function setLang(lang) {
+        const isTR = lang === 'tr';
+        $tr.classList.toggle('active', isTR);
+        $en.classList.toggle('active', !isTR);
+        btr.setAttribute('aria-current', isTR ? 'true' : 'false');
+        ben.setAttribute('aria-current', !isTR ? 'true' : 'false');
+        document.documentElement.setAttribute('lang', isTR ? 'tr' : 'en');
+        localStorage.setItem('cluely_lang', lang);
+        if (location.hash !== '#' + lang) {
+          history.replaceState(null, '', '#' + lang);
+        }
+      }
+
+      // Başlangıç dili: URL hash > localStorage > tarayıcı dili
+      const hash = location.hash.replace('#','');
+      const saved = localStorage.getItem('cluely_lang');
+      const browserIsTR = (navigator.language || '').toLowerCase().startsWith('tr');
+      const initial = (hash === 'tr' || hash === 'en') ? hash : (saved || (browserIsTR ? 'tr' : 'en'));
+      setLang(initial);
+
+      btr.addEventListener('click', () => setLang('tr'));
+      ben.addEventListener('click', () => setLang('en'));
+
+      // Hash direkt değişirse (manuel #tr / #en)
+      window.addEventListener('hashchange', () => {
+        const h = location.hash.replace('#','');
+        if (h === 'tr' || h === 'en') setLang(h);
+      });
+    })();
   </script>
 </body>
 </html>
